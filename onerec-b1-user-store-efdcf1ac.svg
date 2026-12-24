@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" width="1280" height="986" viewBox="0 0 1280 986" role="img">
+  <title id="title">OneRec end-to-end latency at beam width 128</title>
+  <desc id="desc">Lower is better. Median of three round means. Blue circles show full recomputation, orange diamonds show Mooncake restore, and green squares show local hits. 256 tokens: 37.07, 38.02, 34.99 ms. 512 tokens: 42.50, 40.99, 36.47 ms. 1024 tokens: 54.11, 46.78, 39.20 ms. 2048 tokens: 77.63, 56.48, 43.04 ms. 4096 tokens: 135.96, 75.04, 49.97 ms. 5120 tokens: 168.22, 84.73, 53.40 ms. 10240 tokens: 366.48, 130.77, 69.84 ms.</desc>
+  <rect x="0" y="0" width="1280" height="986" fill="#ffffff" rx="12" />
+  <text x="46" y="44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#00776c" text-anchor="start">ONEREC   /   ASCEND 910B4   /   SINGLE REQUEST</text>
+  <text x="46" y="89" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#183048" text-anchor="start">End-to-end latency and savings by input length</text>
+  <text x="46" y="124" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#425972" text-anchor="start">OneRec Qwen3 1.7B  ·  FP16  ·  B = 1  ·  W = 128  ·  128-token pages  ·  Lower is better</text>
+  <line x1="51" y1="163" x2="97" y2="163" stroke="#1e427d" stroke-width="4" />
+  <circle cx="74" cy="163" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <text x="110" y="170" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1e427d" text-anchor="start">Full recomputation</text>
+  <line x1="384" y1="163" x2="430" y2="163" stroke="#bc4b19" stroke-width="4" />
+  <polygon points="407,155 415,163 407,171 399,163" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="443" y="170" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#bc4b19" text-anchor="start">Mooncake restore</text>
+  <line x1="711" y1="163" x2="757" y2="163" stroke="#00776c" stroke-width="4" />
+  <rect x="728" y="157" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <text x="770" y="170" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#00776c" text-anchor="start">Local HBM hit</text>
+  <rect x="852" y="203" width="388" height="399" fill="#f6f8fb" stroke="#dce4eb" rx="13" />
+  <text x="46" y="221" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#183048" text-anchor="start">Full range  ·  ms</text>
+  <text x="875" y="238" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#183048" text-anchor="start">Short inputs  ·  ms</text>
+  <text x="875" y="262" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536982" text-anchor="start">Expanded scale</text>
+  <line x1="95" y1="532.0" x2="743" y2="532.0" stroke="#dce4eb" stroke-width="1" />
+  <text x="84" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">0</text>
+  <line x1="95" y1="496.12" x2="743" y2="496.12" stroke="#dce4eb" stroke-width="1" />
+  <text x="84" y="502.12" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">50</text>
+  <line x1="95" y1="460.25" x2="743" y2="460.25" stroke="#dce4eb" stroke-width="1" />
+  <text x="84" y="466.25" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">100</text>
+  <line x1="95" y1="424.38" x2="743" y2="424.38" stroke="#dce4eb" stroke-width="1" />
+  <text x="84" y="430.38" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">150</text>
+  <line x1="95" y1="388.5" x2="743" y2="388.5" stroke="#dce4eb" stroke-width="1" />
+  <text x="84" y="394.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">200</text>
+  <line x1="95" y1="352.62" x2="743" y2="352.62" stroke="#dce4eb" stroke-width="1" />
+  <text x="84" y="358.62" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">250</text>
+  <line x1="95" y1="316.75" x2="743" y2="316.75" stroke="#dce4eb" stroke-width="1" />
+  <text x="84" y="322.75" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">300</text>
+  <line x1="95" y1="280.88" x2="743" y2="280.88" stroke="#dce4eb" stroke-width="1" />
+  <text x="84" y="286.88" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">350</text>
+  <line x1="95" y1="245.0" x2="743" y2="245.0" stroke="#dce4eb" stroke-width="1" />
+  <text x="84" y="251.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">400</text>
+  <line x1="95.0" y1="532" x2="95.0" y2="538" stroke="#8396a7" stroke-width="1" />
+  <text x="95.0" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">0</text>
+  <line x1="224.6" y1="532" x2="224.6" y2="538" stroke="#8396a7" stroke-width="1" />
+  <text x="224.6" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">2,048</text>
+  <line x1="354.2" y1="532" x2="354.2" y2="538" stroke="#8396a7" stroke-width="1" />
+  <text x="354.2" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">4,096</text>
+  <line x1="419.0" y1="532" x2="419.0" y2="538" stroke="#8396a7" stroke-width="1" />
+  <text x="419.0" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">5,120</text>
+  <line x1="613.4" y1="532" x2="613.4" y2="538" stroke="#8396a7" stroke-width="1" />
+  <text x="613.4" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">8,192</text>
+  <line x1="743.0" y1="532" x2="743.0" y2="538" stroke="#8396a7" stroke-width="1" />
+  <text x="743.0" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">10,240</text>
+  <line x1="95" y1="245" x2="95" y2="532" stroke="#a5b5c3" stroke-width="1" />
+  <line x1="95" y1="532" x2="743" y2="532" stroke="#a5b5c3" stroke-width="1" />
+  <text x="419.0" y="592" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#405974" text-anchor="middle">Input tokens</text>
+  <polyline points="111.2,505.4 127.4,501.5 159.8,493.18 224.6,476.3 354.2,434.45 419.0,411.3 743.0,269.05" fill="none" stroke="#1e427d" stroke-width="3.2" stroke-linejoin="round" />
+  <circle cx="111.2" cy="505.4" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <circle cx="127.4" cy="501.5" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <circle cx="159.8" cy="493.18" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <circle cx="224.6" cy="476.3" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <circle cx="354.2" cy="434.45" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <circle cx="419.0" cy="411.3" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <circle cx="743.0" cy="269.05" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <text x="756.0" y="275.05" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#1e427d" text-anchor="start">366.48</text>
+  <polyline points="111.2,504.72 127.4,502.59 159.8,498.44 224.6,491.48 354.2,478.16 419.0,471.2 743.0,438.17" fill="none" stroke="#bc4b19" stroke-width="3.2" stroke-linejoin="round" />
+  <polygon points="111.2,496.72 119.2,504.72 111.2,512.72 103.2,504.72" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <polygon points="127.4,494.59 135.4,502.59 127.4,510.59 119.4,502.59" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <polygon points="159.8,490.44 167.8,498.44 159.8,506.44 151.8,498.44" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <polygon points="224.6,483.48 232.6,491.48 224.6,499.48 216.6,491.48" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <polygon points="354.2,470.16 362.2,478.16 354.2,486.16 346.2,478.16" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <polygon points="419.0,463.2 427.0,471.2 419.0,479.2 411.0,471.2" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <polygon points="743.0,430.17 751.0,438.17 743.0,446.17 735.0,438.17" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="756.0" y="444.17" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#bc4b19" text-anchor="start">130.77</text>
+  <polyline points="111.2,506.89 127.4,505.83 159.8,503.88 224.6,501.12 354.2,496.15 419.0,493.68 743.0,481.89" fill="none" stroke="#00776c" stroke-width="3.2" stroke-linejoin="round" />
+  <rect x="105.2" y="500.89" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <rect x="121.4" y="499.83" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <rect x="153.8" y="497.88" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <rect x="218.6" y="495.12" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <rect x="348.2" y="490.15" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <rect x="413.0" y="487.68" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <rect x="737.0" y="475.89" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <text x="756.0" y="487.89" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#00776c" text-anchor="start">69.84</text>
+  <line x1="909" y1="532.0" x2="1149" y2="532.0" stroke="#dce4eb" stroke-width="1" />
+  <text x="898" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">30</text>
+  <line x1="909" y1="483.4" x2="1149" y2="483.4" stroke="#dce4eb" stroke-width="1" />
+  <text x="898" y="489.4" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">35</text>
+  <line x1="909" y1="434.8" x2="1149" y2="434.8" stroke="#dce4eb" stroke-width="1" />
+  <text x="898" y="440.8" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">40</text>
+  <line x1="909" y1="386.2" x2="1149" y2="386.2" stroke="#dce4eb" stroke-width="1" />
+  <text x="898" y="392.2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">45</text>
+  <line x1="909" y1="337.6" x2="1149" y2="337.6" stroke="#dce4eb" stroke-width="1" />
+  <text x="898" y="343.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">50</text>
+  <line x1="909" y1="289.0" x2="1149" y2="289.0" stroke="#dce4eb" stroke-width="1" />
+  <text x="898" y="295.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b607b" text-anchor="end">55</text>
+  <line x1="909.0" y1="532" x2="909.0" y2="538" stroke="#8396a7" stroke-width="1" />
+  <text x="909.0" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">256</text>
+  <line x1="989.0" y1="532" x2="989.0" y2="538" stroke="#8396a7" stroke-width="1" />
+  <text x="989.0" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">512</text>
+  <line x1="1149.0" y1="532" x2="1149.0" y2="538" stroke="#8396a7" stroke-width="1" />
+  <text x="1149.0" y="560" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">1,024</text>
+  <line x1="909" y1="289" x2="909" y2="532" stroke="#a5b5c3" stroke-width="1" />
+  <line x1="909" y1="532" x2="1149" y2="532" stroke="#a5b5c3" stroke-width="1" />
+  <text x="1029.0" y="592" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#405974" text-anchor="middle">Input tokens</text>
+  <polyline points="909.0,463.24 989.0,410.47 1149.0,297.64" fill="none" stroke="#1e427d" stroke-width="3.2" stroke-linejoin="round" />
+  <circle cx="909.0" cy="463.24" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <circle cx="989.0" cy="410.47" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <circle cx="1149.0" cy="297.64" r="6.5" fill="#1e427d" stroke="white" stroke-width="1.7" />
+  <text x="1162.0" y="303.64" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1e427d" text-anchor="start">54.11</text>
+  <polyline points="909.0,454.02 989.0,425.22 1149.0,368.94" fill="none" stroke="#bc4b19" stroke-width="3.2" stroke-linejoin="round" />
+  <polygon points="909.0,446.02 917.0,454.02 909.0,462.02 901.0,454.02" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <polygon points="989.0,417.22 997.0,425.22 989.0,433.22 981.0,425.22" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <polygon points="1149.0,360.94 1157.0,368.94 1149.0,376.94 1141.0,368.94" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="1162.0" y="374.94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#bc4b19" text-anchor="start">46.78</text>
+  <polyline points="909.0,483.5 989.0,469.1 1149.0,442.62" fill="none" stroke="#00776c" stroke-width="3.2" stroke-linejoin="round" />
+  <rect x="903.0" y="477.5" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <rect x="983.0" y="463.1" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <rect x="1143.0" y="436.62" width="12" height="12" rx="1" fill="#00776c" stroke="white" stroke-width="1.7" />
+  <text x="1162.0" y="448.62" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#00776c" text-anchor="start">39.20</text>
+  <line x1="46" y1="623" x2="1234" y2="623" stroke="#dce4eb" stroke-width="1" />
+  <text x="46" y="660" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#183048" text-anchor="start">Mooncake latency reduction vs full recomputation</text>
+  <text x="1234" y="660" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#455e76" text-anchor="end">Positive values mean lower latency</text>
+  <line x1="102" y1="823.0" x2="1220" y2="823.0" stroke="#8fa2b5" stroke-width="1.6" />
+  <text x="85" y="829.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="end">0%</text>
+  <line x1="102" y1="786.0" x2="1220" y2="786.0" stroke="#dce4eb" stroke-width="1" />
+  <text x="85" y="792.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="end">20%</text>
+  <line x1="102" y1="749.0" x2="1220" y2="749.0" stroke="#dce4eb" stroke-width="1" />
+  <text x="85" y="755.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="end">40%</text>
+  <line x1="102" y1="712.0" x2="1220" y2="712.0" stroke="#dce4eb" stroke-width="1" />
+  <text x="85" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="end">60%</text>
+  <polyline points="126.0,828.36 324.05,815.99 522.1,797.92 720.15,772.59 918.19,740.1 981.95,731.35 1180.0,704.02" fill="none" stroke="#bc4b19" stroke-width="3.2" stroke-linejoin="round" />
+  <polygon points="126.0,820.36 134.0,828.36 126.0,836.36 118.0,828.36" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="126.0" y="812.36" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#973904" text-anchor="middle">-2.89%</text>
+  <text x="126.0" y="862" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">256</text>
+  <polygon points="324.05,807.99 332.05,815.99 324.05,823.99 316.05,815.99" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="324.05" y="799.99" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#973904" text-anchor="middle">3.79%</text>
+  <text x="324.05" y="862" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">512</text>
+  <polygon points="522.1,789.92 530.1,797.92 522.1,805.92 514.1,797.92" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="522.1" y="781.92" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#973904" text-anchor="middle">13.56%</text>
+  <text x="522.1" y="862" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">1,024</text>
+  <polygon points="720.15,764.59 728.15,772.59 720.15,780.59 712.15,772.59" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="720.15" y="756.59" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#973904" text-anchor="middle">27.25%</text>
+  <text x="720.15" y="862" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">2,048</text>
+  <polygon points="918.19,732.1 926.19,740.1 918.19,748.1 910.19,740.1" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="908.19" y="724.1" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#973904" text-anchor="middle">44.81%</text>
+  <text x="918.19" y="862" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">4,096</text>
+  <polygon points="981.95,723.35 989.95,731.35 981.95,739.35 973.95,731.35" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="991.95" y="715.35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#973904" text-anchor="middle">49.54%</text>
+  <text x="981.95" y="862" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">5,120</text>
+  <polygon points="1180.0,696.02 1188.0,704.02 1180.0,712.02 1172.0,704.02" fill="#bc4b19" stroke="white" stroke-width="1.7" />
+  <text x="1180.0" y="688.02" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#973904" text-anchor="middle">64.31%</text>
+  <text x="1180.0" y="862" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405974" text-anchor="middle">10,240</text>
+  <text x="656" y="891" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405974" text-anchor="middle">Input tokens on a logarithmic scale</text>
+  <line x1="46" y1="907" x2="1234" y2="907" stroke="#dce4eb" stroke-width="1" />
+  <text x="46" y="938" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#415977" text-anchor="start">Three rounds of 100 calls per path. Latencies use median round means. Reductions use median paired ratios.</text>
+  <text x="46" y="966" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#415977" text-anchor="start">The 256-token point is a one-page supplement. At 128 tokens there is no full page to reuse. Candidate efdcf1ac.</text>
+</svg>
